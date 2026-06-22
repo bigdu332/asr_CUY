@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 输出结果（运行时生成）
+output/*.txt
+
+# macOS
+.DS_Store
+.AppleDouble
+.Spotlight-V100
+
+# 音频文件（太大，不纳入仓库）
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.aac
+*.wma
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 模型缓存（非常大，不纳入仓库）
+# 模型缓存在 ~/.cache/modelscope/，不会进入项目目录
